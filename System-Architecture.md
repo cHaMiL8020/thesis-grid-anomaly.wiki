@@ -1,3 +1,8 @@
+
+
+
+````markdown
+```mermaid
 flowchart TD
     subgraph Data_Layer[Data Layer]
         A1[ENTSO-E Market Data (Load, Wind, Solar, Price)]
