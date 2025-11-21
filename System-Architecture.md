@@ -10,8 +10,8 @@ The system integrates **machine learning**, **logical reasoning**, and **finance
 ```mermaid
 flowchart TD
     subgraph Data_Layer[Data Layer]
-        A1[ENTSO-E Market Data\n(Load, Wind, Solar, Price)]
-        A2[Open-Meteo Weather Data\n(Temp, Radiation, Wind, Humidity)]
+        A1[ENTSO-E Market Data (Load, Wind, Solar, Price)]
+        A2[Open-Meteo Weather Data (Temperature, Radiation, Wind, Humidity)]
         A3[Calendar & Holidays]
         A4[Physics-Based Features]
     end
@@ -19,28 +19,28 @@ flowchart TD
     subgraph Processing[Preprocessing & Feature Engineering]
         B1[Align & Merge Datasets]
         B2[Handle Missing Values]
-        B3[Compute CFs\n(Solar/Wind)]
+        B3[Compute CFs (Solar/Wind)]
         B4[Add Lags & Rolling Features]
         B5[Seasonality Encodings]
-        B6[Winsorization\n(outlier trimming)]
+        B6[Winsorization (Outlier Trimming)]
     end
 
-    subgraph Learning[Learning Layer\n(dCeNN + ELM)]
-        C1[Tiny dCeNN Encoder\n(masked iterative linear blocks)]
+    subgraph Learning[Learning Layer (dCeNN + ELM)]
+        C1[Tiny dCeNN Encoder (masked iterative blocks)]
         C2[ELM Regression Heads]
-        C3[Forecasts:\nLoad, Price, CF_Solar, CF_Wind]
+        C3[Forecasts: Load, Price, CF_Solar, CF_Wind]
     end
 
     subgraph Anomaly_Detection[Anomaly Detection]
         D1[Residual Computation]
         D2[Conformal Threshold Calibration]
-        D3[Bucketed Thresholds\n(hour/holiday)]
+        D3[Bucketed Thresholds (hour/holiday)]
         D4[Combined Anomaly Score]
     end
 
     subgraph Reasoning[ASP Reasoning Layer]
         E1[Logical Rules]
-        E2[Persistence ≥ 3h]
+        E2[Persistence >= 3 hours]
         E3[Holiday Filtering]
         E4[Refined Anomalies Output]
     end
@@ -48,8 +48,8 @@ flowchart TD
     subgraph Finance[Finance-Aware Utility Mapping]
         F1[Price/Load Direction Prediction]
         F2[VRE Regime Classification]
-        F3[Action Decision\n(buy/dispatch, sell/defer, hold)]
-        F4[Utility Function\n(price impact, anomalies, penalties)]
+        F3[Action Decision (buy/dispatch, sell/defer, hold)]
+        F4[Utility Function (price impact, anomalies, penalties)]
     end
 
     subgraph Edge[Edge Deployment]
@@ -80,3 +80,4 @@ flowchart TD
     G1 --> G4
     G2 --> G4
     G3 --> G4
+
