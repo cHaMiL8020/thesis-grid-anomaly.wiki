@@ -24,7 +24,7 @@ This Wiki documents:
 - [ASP Reasoning Layer](ASP-Reasoning-Layer)
 - [Finance-Aware Utility Mapping](Finance-Aware-Utility-Mapping)
 - [Edge Deployment](Edge-Deployment)
-
+- [System Architecture](System Architecture)
 ---
 
 ## 🎯 High-Level Goal
