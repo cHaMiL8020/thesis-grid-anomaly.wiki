@@ -1,4 +1,4 @@
-# 📘 Finance-Aware, Weather-Informed Anomaly Detection for Electricity Markets & Grid Operations
+# Finance-Aware, Weather-Informed Anomaly Detection for Electricity Markets & Grid Operations
 
 Welcome to the official Wiki of the **dCeNN–ELM–ASP anomaly detection system** developed for:
 
