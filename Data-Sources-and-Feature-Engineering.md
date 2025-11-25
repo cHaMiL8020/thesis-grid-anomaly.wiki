@@ -1,4 +1,4 @@
-# 📊 Data Sources & Feature Engineering
+#  Data Sources & Feature Engineering
 
 ## 🇦🇹 Region: Austria (2017–2022)
 
