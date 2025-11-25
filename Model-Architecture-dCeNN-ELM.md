@@ -1,4 +1,4 @@
-# 🧠 Model Architecture: dCeNN + ELM
+#  Model Architecture: dCeNN + ELM
 
 The system uses a two-stage hybrid learning architecture.
 
