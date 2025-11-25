@@ -1,14 +1,3 @@
-<h2>System Architecture (PDF Preview)</h2>
+## System Architecture
 
-<iframe 
-    src="https://github.com/user-attachments/files/23724534/System.Architecture.pdf#zoom=100&view=FitH" 
-    width="100%" 
-    height="900px" 
-    style="border: 1px solid #aaa;">
-</iframe>
-
-<p>
-  <a href="https://github.com/user-attachments/files/23724534/System.Architecture.pdf">
-    Download System Architecture.pdf
-  </a>
-</p>
+[![System Architecture](https://github.com/user-attachments/assets/c0e3d41f-29e7-45be-a86a-8ab85bd1aefa)](https://github.com/user-attachments/files/23724534/System.Architecture.pdf)
