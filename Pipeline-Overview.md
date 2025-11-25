@@ -1,4 +1,4 @@
-# 🚀 Pipeline Overview
+#  Pipeline Overview
 
 This system contains **three major phases**:
 
