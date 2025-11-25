@@ -1,4 +1,4 @@
-# 🧩 ASP Reasoning Layer
+#  ASP Reasoning Layer
 
 After raw anomalies are detected, ASP is applied to enforce consistency.
 
