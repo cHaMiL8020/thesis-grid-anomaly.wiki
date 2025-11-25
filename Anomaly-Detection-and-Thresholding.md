@@ -1,4 +1,4 @@
-# ⚠️ Anomaly Detection & Thresholding
+#  Anomaly Detection & Thresholding
 
 ## 1. Residual Computation
 Residual = true − predicted for each target.
