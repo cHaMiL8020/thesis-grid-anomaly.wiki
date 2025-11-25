@@ -1,4 +1,4 @@
-# 💶 Finance-Aware Utility Mapping
+#  Finance-Aware Utility Mapping
 
 This layer evaluates **economic impact** of anomalies.
 
