@@ -1,4 +1,4 @@
-# 🖥️ Edge Deployment
+#  Edge Deployment
 
 The pipeline exports a fully self-contained model bundle:
 
